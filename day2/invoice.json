@@ -1,0 +1,36 @@
+{
+    "invoice_id": "INV-2026-089",
+    "supplier": "Nilgiri Roasters & Supplies",
+    "currency": "INR",
+    "tax_rate": 0.05,
+    "line_items": [
+        {
+            "sku": "CF-01",
+            "name": "Filter Coffee Blend (5kg)",
+            "unit_price": 2400.0,
+            "qty": 3,
+            "delivered": true
+        },
+        {
+            "sku": "MK-04",
+            "name": "Full Cream Milk (12L Pack)",
+            "unit_price": 780.0,
+            "qty": 5,
+            "delivered": true
+        },
+        {
+            "sku": "CP-09",
+            "name": "Paper Cups 150ml (500pc)",
+            "unit_price": 650.0,
+            "qty": 2,
+            "delivered": false
+        },
+        {
+            "sku": "SG-02",
+            "name": "Cane Sugar (10kg)",
+            "unit_price": 490.0,
+            "qty": 2,
+            "delivered": true
+        }
+    ]
+}
